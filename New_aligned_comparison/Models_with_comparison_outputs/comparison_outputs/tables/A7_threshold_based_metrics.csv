@@ -1,0 +1,9 @@
+Model,Threshold_rule,Threshold,TP,TN,FP,FN,Sensitivity (Recall/TPR),Specificity (TNR),Accuracy,Precision (PPV),F1-score,MCC
+LightGBM,Youden's J,0.3983,310,451,28,16,0.9509,0.9415,0.9453,0.9172,0.9337,0.8877
+LightGBM,Fixed 0.5 (normalized),0.5,306,453,26,20,0.9387,0.9457,0.9429,0.9217,0.9301,0.8819
+Logistics Regression,Youden's J,0.556,285,430,49,41,0.8742,0.8977,0.8882,0.8533,0.8636,0.7691
+Logistics Regression,Fixed 0.5 (normalized),0.5,289,418,61,37,0.8865,0.8727,0.8783,0.8257,0.855,0.7517
+Random Forest,Youden's J,0.5918,294,449,30,32,0.9018,0.9374,0.923,0.9074,0.9046,0.84
+Random Forest,Fixed 0.5 (normalized),0.5,298,435,44,28,0.9141,0.9081,0.9106,0.8713,0.8922,0.8165
+AHP,Youden's J,0.482,270,324,155,56,0.8282,0.6764,0.7379,0.6353,0.719,0.4962
+AHP,Fixed 0.5 (normalized),0.5,269,325,154,57,0.8252,0.6785,0.7379,0.6359,0.7183,0.4951

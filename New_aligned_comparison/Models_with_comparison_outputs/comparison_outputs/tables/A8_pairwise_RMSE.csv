@@ -1,0 +1,5 @@
+,LightGBM,Logistics Regression,Random Forest,AHP
+LightGBM,0.0,0.1973,0.1427,0.3915
+Logistics Regression,0.1973,0.0,0.1306,0.3308
+Random Forest,0.1427,0.1306,0.0,0.3205
+AHP,0.3915,0.3308,0.3205,0.0

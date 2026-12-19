@@ -1,0 +1,5 @@
+Model,RMSE,MAE,N_points
+LightGBM,0.2153,0.0656,805
+Logistics Regression,0.3141,0.1857,805
+Random Forest,0.2581,0.1529,805
+AHP,0.4664,0.3524,805

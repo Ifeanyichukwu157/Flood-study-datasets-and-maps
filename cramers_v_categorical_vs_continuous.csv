@@ -1,0 +1,11 @@
+Categorical,Factor,Cramers_V
+land_use,elevation,0.25033517894494367
+land_use,rainfall,0.221567131433538
+land_use,clay,0.19339913655503319
+land_use,distance_to_river,0.19298615373581193
+land_use,Hand,0.1779982503595978
+land_use,distance_to_road,0.17517670983452258
+land_use,drainage_density,0.16420210337681931
+land_use,twi,0.14401029319814956
+land_use,slope,0.11293718683630262
+land_use,Flow_Acc,0.036055324136346205

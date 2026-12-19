@@ -1,0 +1,4 @@
+,SHAP,Integrated Gradients,ALE,PDP/ICE,Permutation
+LightGBM,True,False,True,True,True
+Random Forest,True,False,True,True,True
+Logistic Regression,True,True,True,True,True
